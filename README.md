@@ -1,27 +1,30 @@
 # Haven Tools
 
-A responsive, local-first collection of productivity and e-commerce utilities. The site is static HTML/CSS/JavaScript and does not require a build step or paid API.
+A responsive, local-first collection of practical utilities for everyday productivity and e-commerce operations. The current app is a static HTML/CSS/JavaScript website; no framework, account, paid API, or backend is required.
 
 ## Run locally
 
-Open `index.html` in a modern browser, or run a static server such as `npx serve .`.
+Open `index.html` in a modern browser, or run `npm run start` after installing Node.js.
 
 ## Included tools
 
-- Image conversion (JPG, PNG, WEBP), resize/compress, dimensions inspection, image print-to-PDF
-- CSV cleanup and duplicate-row removal; JSON ↔ CSV
-- Courier rate workspace with manual standardisation, CSV preview and exports
-- Forward/COD/RTO estimate, volumetric weight, product contribution, GST and marketplace fee calculators
-- Local tasks and notes, Pomodoro, stopwatch, countdown, text tools, everyday calculator, password generator
+- Image conversion (JPG, PNG, WEBP), resize/compress, image-to-PDF print workflow
+- CSV cleanup and duplicate removal; JSON ↔ CSV conversion
+- Courier rate workspace with manual standardisation and CSV exports
+- Shipping estimate, volumetric weight, product contribution and GST calculators
+- Local tasks and notes, Pomodoro, stopwatch, text tools, everyday calculator and password generator
 
-## Important limitations
+## Privacy and data
 
-- Files are processed locally in the browser. Tasks and notes are stored in this browser's local storage and are not cloud-synced.
-- Spreadsheet `.xlsx` import, PDF text/table extraction, scanned-PDF/image OCR, automatic courier column mapping, and advanced rate-rule parsing are not included. Export Excel sheets to CSV before importing.
-- Courier comparison only compares entered rates; it does not infer like-for-like service equivalence, minimum charges, weight rounding, fuel/remote surcharges, COD percentages, taxes on each fee, or contract-specific terms. Verify against the carrier contract before operational use.
-- Images to PDF uses the browser print dialog; choose “Save as PDF”.
-- Marketplace fees and GST are estimates based on values you enter, not official platform quotes or tax advice.
+Image and file processing runs in the browser. Tasks and notes use this browser's local storage and are not cloud-synced. Do not use a shared/public device for private notes.
+
+## Current limitations
+
+- XLSX import, PDF table extraction, OCR, automatic courier-column mapping and advanced carrier rule parsing are not implemented.
+- Courier comparison groups only identical service, zone and weight slab entries. It ranks entered forward + additional + COD charges including the entered GST rate; RTO is displayed separately. It does not model minimum charges, weight rounding, fuel/remote surcharges, COD percentages, or contract-specific tax treatment. Verify carrier contracts before operational decisions.
+- Images-to-PDF opens the browser print dialog; choose “Save as PDF”.
+- Marketplace fees and GST are estimates based on user-entered values, not official platform quotes or tax advice.
 
 ## Deployment
 
-Static hosting compatible (including Vercel). No environment variables or paid services required.
+Static hosting compatible, including Vercel. No environment variables or paid services are required.
