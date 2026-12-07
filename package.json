@@ -1,0 +1,10 @@
+{
+  "name": "haven-tools",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local-first productivity and e-commerce utilities",
+  "scripts": {
+    "start": "npx serve .",
+    "build": "node -e \"const fs=require('fs');if(!fs.existsSync('index.html'))process.exit(1);console.log('Static site ready')\""
+  }
+}
