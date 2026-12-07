@@ -1,0 +1,9 @@
+{
+  "name": "Haven Tools",
+  "short_name": "Haven",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f3ed",
+  "theme_color": "#315c49",
+  "description": "A calm workbench for everyday tools."
+}
